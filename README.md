@@ -2,6 +2,14 @@
 
 Code for a forearm-worn sensor that records arm turning speed during a seated phone-transfer task (SSIE 639 final project).
 
+<p align="center">
+  <img src="images/sensor-worn.jpg" width="380" alt="GY-521 sensor strapped to the forearm and wired to the Arduino">
+</p>
+
+<p align="center">
+  <img src="images/dashboard.jpg" width="760" alt="Serial Studio trial recorder during a recording">
+</p>
+
 ## Hardware
 
 - ELEGOO Uno R3
